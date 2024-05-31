@@ -24,7 +24,7 @@
 7. Edição e deleção de templates
 8. Criar formulário de avaliação
 9. Edição e deleção de templates
-10. Criação de formulário para docentes ou dicentes
+10. Criação de formulário para docentes ou discentes
 11. Visualização de formulários para responder 
 12. Responder formulário
 13. Visualização de resultados dos formulários
