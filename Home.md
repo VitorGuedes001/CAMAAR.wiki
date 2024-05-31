@@ -80,7 +80,36 @@
 - **Descrição**: Exibir uma mensagem de confirmação ao usuário após a definição bem-sucedida da senha.
 - **Justificativa**: Informar ao usuário que o processo foi concluído com sucesso.
 
-##### 4. Importação de dados do SIGA
+##### 3. Sistema de Login
+###### 3.1 Campo e-mail e senha são obrigatórios
+- **Descrição**: Os campos de e-mail e senha devem ser preenchidos para permitir a submissão do formulário de login.
+- **Justificativa**: Garantir que o usuário forneça as informações necessárias para autenticação.
+
+###### 3.2 Somente é aceito e-mails já cadastrados no sistema
+- **Descrição**: O sistema deve verificar se o e-mail inserido está cadastrado no sistema antes de prosseguir com a autenticação.
+- **Justificativa**: Garantir que apenas usuários registrados possam acessar o sistema.
+
+###### 3.3 Correspondência de e-mail e senha
+- **Descrição**: O sistema deve verificar se a senha inserida corresponde à senha do e-mail cadastrado no sistema.
+- **Justificativa**: Garantir que apenas usuários autenticados com credenciais válidas possam acessar o sistema.
+
+###### 3.4 Redirecionamento após login bem-sucedido
+- **Descrição**: Caso o e-mail e senha correspondam a um usuário cadastrado no sistema, redirecionar o usuário para a página principal (página de avaliações do sistema CAMAAR).
+- **Justificativa**: Fornecer acesso ao conteúdo relevante do sistema após autenticação bem-sucedida.
+
+###### 3.5 Mensagem de erro para e-mail não cadastrado
+- **Descrição**: Caso o e-mail inserido não esteja cadastrado no sistema, exibir uma mensagem de erro informando que o e-mail não está cadastrado.
+- **Justificativa**: Informar ao usuário que o e-mail inserido não está registrado no sistema, prevenindo tentativas de login inválidas.
+
+###### 3.6 Mensagem de erro para senha incorreta
+- **Descrição**: Caso a senha inserida não corresponda à senha do e-mail cadastrado, exibir uma mensagem de erro informando que a senha está incorreta.
+- **Justificativa**: Informar ao usuário que a senha inserida não é válida para o e-mail fornecido.
+
+###### 3.7 Redirecionamento ao tentar acessar página sem estar logado
+- **Descrição**: Caso o usuário tente acessar uma página protegida sem estar logado, redirecioná-lo para a página de login e exibir uma mensagem informando que o login é necessário.
+- **Justificativa**: Garantir que apenas usuários autenticados possam acessar páginas protegidas do sistema.
+
+##### 4. Importação de dados do SIGAA
 
 ###### 1.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de importação de dados.
@@ -268,6 +297,37 @@
 - **Descrição**: Após a submissão bem-sucedida do questionário, o sistema deve exibir uma mensagem de confirmação.
 - **Justificativa**: Informar o usuário de que suas respostas foram registradas com sucesso.
 
+# Visualização de Resultados dos Formulários
+
+##### 12. Regras de Negócio
+
+###### 12.1 Regra Geral 1: Permissões de Acesso
+- **Descrição**: A visualização de resultados dos formulários está disponível apenas para administradores autenticados.
+- **Justificativa**: Garantir que apenas usuários autorizados possam acessar os resultados dos formulários.
+
+###### 12.2 Regra Geral 2: Acesso à Página de Avaliação
+- **Descrição**: O acesso à página de avaliação é necessário para visualizar os resultados dos formulários.
+- **Justificativa**: Permitir ao administrador acessar as informações relevantes para a geração de relatórios.
+
+###### 12.3 Regra Geral 3: Opção de Resultados dos Formulários
+- **Descrição**: A opção para visualizar os resultados dos formulários deve estar disponível na página de avaliação.
+- **Justificativa**: Facilitar o acesso do administrador aos resultados dos formulários para análise.
+
+###### 12.4 Regra Geral 4: Visualização da Lista de Turmas e Formulários
+- **Descrição**: O sistema deve exibir uma lista de turmas e seus respectivos formulários na página de resultados.
+- **Justificativa**: Permitir ao administrador identificar facilmente os formulários disponíveis para análise.
+
+###### 12.5 Regra Geral 5: Visualização de Formulários Respondidos com Sucesso
+- **Descrição**: Apenas os formulários que foram respondidos com sucesso devem ser exibidos na lista de resultados.
+- **Justificativa**: Fornecer ao administrador informações relevantes para a análise do desempenho das turmas.
+
+###### 12.6 Regra Geral 6: Tratamento de Erro ao Carregar Lista de Resultados
+- **Descrição**: O sistema deve lidar adequadamente com possíveis erros ao carregar a lista de resultados dos formulários, exibindo uma mensagem de erro e orientando o administrador a tentar novamente mais tarde.
+- **Justificativa**: Garantir uma experiência consistente para o administrador, mesmo em condições adversas.
+
+###### 12.7 Regra Geral 7: Visualização de Resultados dos Formulários Vazia
+- **Descrição**: Caso não haja resultados disponíveis para os formulários, o sistema deve exibir uma lista vazia e uma mensagem de aviso indicando que é necessário esperar que os formulários sejam respondidos.
+- **Justificativa**: Informar ao administrador sobre a falta de dados disponíveis para análise e orientá-lo sobre as próximas etapas.
 
 
 ##### 13. Atualizar a Base de Dados
@@ -306,6 +366,32 @@
 ###### 1.9 Regra Geral 9: Mensagem de Erro para Problemas na Base de Dados
 - **Descrição**: O sistema deve exibir uma mensagem de erro caso haja problemas na base de dados que impeçam a atualização.
 - **Justificativa**: Informar o administrador sobre problemas técnicos que precisam ser resolvidos antes da atualização.
+
+##### 14. Geração de Relatório em CSV
+###### 14.1 Regra Geral 1: Permissões de Acesso
+- **Descrição**: A funcionalidade de geração de relatório em CSV está disponível apenas para administradores autenticados.
+- **Justificativa**: Garantir que apenas usuários autorizados possam acessar e baixar os relatórios.
+
+###### 14.2 Regra Geral 2: Acesso à Página de Resultados dos Formulários
+- **Descrição**: O acesso à página de resultados dos formulários é necessário para selecionar os dados a serem incluídos no relatório em CSV.
+- **Justificativa**: Permitir ao administrador escolher os resultados específicos que deseja avaliar.
+
+###### 14.3 Regra Geral 3: Seleção de Formulário
+- **Descrição**: O administrador deve selecionar um formulário específico na página de resultados antes de gerar o relatório em CSV.
+- **Justificativa**: Garantir que os dados relevantes sejam incluídos no relatório.
+
+###### 14.4 Regra Geral 4: Geração do Relatório
+- **Descrição**: Ao selecionar um formulário e clicar na opção para gerar o relatório em CSV, o sistema deve criar o arquivo correspondente.
+- **Justificativa**: Fornecer ao administrador uma forma de avaliar o desempenho das turmas cadastradas no sistema.
+
+###### 14.5 Regra Geral 5: Disponibilização para Download
+- **Descrição**: Após a geração do relatório em CSV, o arquivo deve ser disponibilizado para download.
+- **Justificativa**: Permitir que o administrador tenha acesso fácil aos dados para análise posterior.
+
+###### 14.6 Regra Geral 6: Aviso ao não Selecionar um Formulário
+- **Descrição**: Caso o administrador tente gerar o relatório em CSV sem selecionar um formulário, um aviso deve ser exibido.
+- **Justificativa**: Orientar o administrador sobre a necessidade de selecionar um formulário antes de prosseguir.
+
 
 
 #### Política de Branching
