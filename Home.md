@@ -81,6 +81,44 @@
 - **Descrição**: Exibir uma mensagem de confirmação ao usuário após a definição bem-sucedida da senha.
 - **Justificativa**: Informar ao usuário que o processo foi concluído com sucesso.
 
+###### 4. Importação de dados do SIGA
+
+###### 1.1 Regra Geral 1: Permissões de Acesso
+- **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de importação de dados.
+- **Justificativa**: Garantir a segurança e integridade dos dados ao limitar a funcionalidade a usuários autorizados.
+
+###### 1.2 Regra Geral 2: Formato do Arquivo
+- **Descrição**: O arquivo de dados deve estar em formato JSON e seguir o template específico com os campos `code`, `classCode`, `semester`, e uma lista `discente` que inclui os campos `nome`, `curso`, `matricula`, `usuario`, `formacao`, `ocupacao`, `email` para dados dos alunos, e no formato 'code','name','class','class','code','semester','time' para dados de turmas.
+- **Justificativa**: Padronizar a entrada de dados para facilitar a importação e validação.
+
+###### 1.3 Regra de Processamento 1: Atualização da Base de Dados
+- **Descrição**: Importar os dados do arquivo JSON popular a base de dados do sistema CAMAAR.
+- **Justificativa**: Manter a base de dados populada com as informações mais recentes do SIGAA.
+
+###### 1.4 Regra de Confirmação 1: Mensagem de Sucesso
+- **Descrição**: Exibir uma mensagem de confirmação ao Administrador após a conclusão bem-sucedida da importação.
+- **Justificativa**: Informar ao Administrador que a importação foi concluída com sucesso.
+
+###### 1.5 Regra de Notificação 1: Mensagem de Erro de Formato
+- **Descrição**: Exibir uma mensagem de erro se o formato do arquivo JSON for inválido.
+- **Justificativa**: Informar ao Administrador sobre o problema para que possa corrigir o arquivo.
+
+###### 1.6 Regra de Ação 1: Cancelamento da Importação
+- **Descrição**: A importação não deve ser realizada se o formato do arquivo JSON for inválido.
+- **Justificativa**: Garantir a integridade da base de dados do sistema.
+
+###### 1.7 Regra de Validação 1: Tipo de Arquivo
+- **Descrição**: Verificar se o arquivo selecionado é um arquivo JSON válido.
+- **Justificativa**: Garantir que somente arquivos no formato correto sejam importados.
+
+###### 1.8 Regra de Notificação 2: Mensagem de Erro de Tipo de Arquivo
+- **Descrição**: Exibir uma mensagem de erro se o arquivo selecionado não for um arquivo JSON válido (por exemplo, arquivo de texto ou CSV).
+- **Justificativa**: Informar ao Administrador sobre a seleção incorreta de arquivo para que possa selecionar o arquivo correto.
+
+###### 1.9 Regra de Ação 2: Cancelamento da Importação
+- **Descrição**: A importação não deve ser realizada se o arquivo selecionado não for um arquivo JSON válido.
+- **Justificativa**: Garantir a integridade da base de dados do sistema.
+
 
 #### Política de Branching
 ##### Tipos de Branch:
