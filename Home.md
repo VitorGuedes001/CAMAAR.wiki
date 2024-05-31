@@ -218,6 +218,38 @@
 - **Descrição**: Se o Administrador tentar salvar o formulário sem preencher todos os campos obrigatórios, o sistema deve exibir uma mensagem de erro.
 - **Justificativa**: Informar ao Administrador que todos os campos obrigatórios devem ser preenchidos para a criação do formulário.
 
+##### 9. Criação de formulário para docentes ou discentes
+###### 1.1 Regra Geral 1: Permissões de Acesso
+- **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de criação de formulários para docentes ou discentes.
+- **Justificativa**: Garantir que apenas usuários autorizados possam criar formulários de avaliação.
+
+###### 1.2 Regra Geral 2: Seleção de Tipo de Destinatário
+- **Descrição**: O Administrador deve selecionar se o formulário é destinado a docentes, discentes ou ambos antes de criar o formulário.
+- **Justificativa**: Garantir a clareza e a precisão no direcionamento das avaliações.
+
+####### 1.3 Regra Geral 3: Seleção de Template
+- **Descrição**: O Administrador deve selecionar um template existente para criar um novo formulário de avaliação.
+- **Justificativa**: Padronizar os formulários de avaliação para garantir a consistência dos dados coletados.
+
+###### 1.4 Regra Geral 4: Especificação de Turma
+- **Descrição**: O Administrador deve especificar a turma a ser avaliada para o novo formulário.
+- **Justificativa**: Associar o formulário de avaliação a turmas para facilitar a análise de desempenho.
+
+###### 1.5 Regra de Validação 1: Verificação de Tipo de Destinatário
+- **Descrição**: O sistema deve verificar se o tipo de destinatário (docentes, discentes ou ambos) foi selecionado antes de permitir a criação do formulário.
+- **Justificativa**: Evitar a criação de formulários sem um destinatário definido.
+
+###### 1.6 Regra de Notificação 1: Mensagem de Erro por Falta de Tipo de Destinatário
+- **Descrição**: Se o Administrador tentar salvar o formulário sem escolher o tipo de destinatário, o sistema deve exibir uma mensagem de erro.
+- **Justificativa**: Informar ao Administrador que a seleção de um tipo de destinatário é obrigatória para a criação do formulário.
+
+###### 1.7 Regra de Validação 2: Verificação de Campos Obrigatórios
+- **Descrição**: O sistema deve verificar se todos os campos obrigatórios (template, turma e matéria) foram preenchidos antes de permitir a criação do formulário.
+- **Justificativa**: Garantir que todas as informações necessárias estejam presentes para a criação do formulário.
+
+###### 1.8 Regra de Notificação 2: Mensagem de Erro por Campos Não Preenchidos
+- **Descrição**: Se o Administrador tentar salvar o formulário sem preencher todos os campos obrigatórios, o sistema deve exibir uma mensagem de erro.
+- **Justificativa**: Informar ao Administrador que todos os campos obrigatórios devem ser preenchidos para a criação do formulário.
 
 
 #### Política de Branching
