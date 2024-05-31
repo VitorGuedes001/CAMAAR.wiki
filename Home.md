@@ -149,6 +149,24 @@
 - **Descrição**: Exibir uma mensagem de erro se o Administrador tentar salvar o template sem adicionar nenhum item.
 - **Justificativa**: Alertar o Administrador sobre a necessidade de adicionar itens ao template.
 
+##### 6. Visualização dos templates criados
+
+###### 1.1 Regra Geral 1: Permissões de Acesso
+- **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de visualização de templates.
+- **Justificativa**: Garantir que apenas usuários autorizados possam visualizar os templates criados.
+
+###### 1.2 Regra de Exibição 1: Listagem de Templates
+- **Descrição**: O sistema deve exibir uma lista de todos os templates criados, mostrando o nome, a descrição e as opções de editar ou deletar.
+- **Justificativa**: Facilitar a identificação e o acesso aos templates disponíveis para uso ou edição.
+
+###### 1.3 Regra de Exibição 2: Detalhes do Template
+- **Descrição**: Ao selecionar um template específico da lista, o sistema deve exibir os detalhes completos do template, incluindo todos os itens e configurações.
+- **Justificativa**: Permitir uma visualização detalhada para facilitar a edição ou revisão do template.
+
+###### 1.4 Regra de Exibição 3: Mensagem de Ausência de Templates
+- **Descrição**: Se não houver nenhum template criado no sistema, o sistema deve exibir uma mensagem informando que não há templates disponíveis e mostrar a opção de criar um novo template.
+- **Justificativa**: Orientar o usuário sobre as próximas ações a serem tomadas na ausência de templates.
+
 
 #### Política de Branching
 ##### Tipos de Branch:
