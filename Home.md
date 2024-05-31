@@ -193,6 +193,33 @@
 - **Descrição**: Se houver problemas com as alterações feitas, o sistema deve exibir uma mensagem de erro.
 - **Justificativa**: Alertar o Administrador sobre problemas de validação e impedir a atualização do template.
 
+##### 8. Criar formulário de avaliação
+
+###### 1.1 Regra Geral 1: Permissões de Acesso
+- **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de criação de formulários de avaliação.
+- **Justificativa**: Garantir que apenas usuários autorizados possam criar formulários de avaliação.
+
+###### 1.2 Regra de Processamento 1: Seleção de Template
+- **Descrição**: O Administrador deve selecionar um template existente para criar um novo formulário de avaliação.
+- **Justificativa**: Garantir que o formulário de avaliação seja baseado em um modelo padronizado.
+
+###### 1.3 Regra de Processamento 2: Especificação de Turmas e Semestre
+- **Descrição**: O Administrador deve especificar as turmas e o semestre atual para o novo formulário.
+- **Justificativa**: Associar o formulário de avaliação a turmas e semestres específicos para facilitar a análise de desempenho.
+
+###### 1.4 Regra de Confirmação 1: Criação do Formulário
+- **Descrição**: Após selecionar o template e especificar as turmas e o semestre, o Administrador deve salvar o novo formulário.
+- **Justificativa**: Garantir que o formulário de avaliação seja criado e armazenado no sistema.
+
+###### 1.5 Regra de Validação 1: Verificação de Template
+- **Descrição**: O sistema deve verificar se um template foi selecionado antes de permitir a criação do formulário.
+- **Justificativa**: Evitar a criação de formulários sem um modelo definido.
+
+###### 1.6 Regra de Notificação 2: Mensagem de Erro por Campos Não Preenchidos
+- **Descrição**: Se o Administrador tentar salvar o formulário sem preencher todos os campos obrigatórios, o sistema deve exibir uma mensagem de erro.
+- **Justificativa**: Informar ao Administrador que todos os campos obrigatórios devem ser preenchidos para a criação do formulário.
+
+
 
 #### Política de Branching
 ##### Tipos de Branch:
