@@ -81,7 +81,7 @@
 - **Descrição**: Exibir uma mensagem de confirmação ao usuário após a definição bem-sucedida da senha.
 - **Justificativa**: Informar ao usuário que o processo foi concluído com sucesso.
 
-###### 4. Importação de dados do SIGA
+##### 4. Importação de dados do SIGA
 
 ###### 1.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de importação de dados.
@@ -118,6 +118,36 @@
 ###### 1.9 Regra de Ação 2: Cancelamento da Importação
 - **Descrição**: A importação não deve ser realizada se o arquivo selecionado não for um arquivo JSON válido.
 - **Justificativa**: Garantir a integridade da base de dados do sistema.
+
+##### 5. Criar template de formulário
+
+###### 1.1 Regra Geral 1: Permissões de Acesso
+- **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de criação de templates de formulários.
+- **Justificativa**: Garantir que apenas usuários autorizados possam criar e gerenciar templates de formulários.
+
+###### 1.2 Regra Geral 2: Modelo de Formulário
+- **Descrição**: O sistema deve oferecer opções de modelos de formulários para seleção durante a criação do template.
+- **Justificativa**: Facilitar o processo de criação fornecendo modelos pré-definidos.
+
+###### 1.3 Regra de Validação 1: Configuração de Perguntas
+- **Descrição**: O Administrador deve configurar as perguntas e opções desejadas no template de formulário.
+- **Justificativa**: Personalizar o formulário de acordo com as necessidades específicas de avaliação.
+
+###### 1.4 Regra de Processamento 1: Salvamento do Template
+- **Descrição**: Após a configuração das perguntas e opções, o Administrador deve salvar o template.
+- **Justificativa**: Preservar as configurações feitas e permitir o uso futuro do template.
+
+###### 1.5 Regra de Confirmação 1: Mensagem de Sucesso
+- **Descrição**: Exibir uma mensagem de confirmação ao Administrador após a criação bem-sucedida do template.
+- **Justificativa**: Informar ao Administrador que o template foi criado com sucesso.
+
+###### 1.6 Regra de Validação 2: Adição de Itens
+- **Descrição**: É obrigatório adicionar pelo menos um item (pergunta) ao template antes de salvá-lo.
+- **Justificativa**: Garantir que o template tenha conteúdo significativo para avaliação.
+
+###### 1.7 Regra de Notificação 1: Mensagem de Erro
+- **Descrição**: Exibir uma mensagem de erro se o Administrador tentar salvar o template sem adicionar nenhum item.
+- **Justificativa**: Alertar o Administrador sobre a necessidade de adicionar itens ao template.
 
 
 #### Política de Branching
