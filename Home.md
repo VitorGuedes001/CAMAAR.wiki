@@ -10,7 +10,7 @@
  Entre as metodologias para gerenciamento de equipe e projeto, foi escolhida a Scrum, na qual Marcelo Vitor e Johnatan Sousa desempenharam os papéis de Scrum Master e Product Owner, respectivamente.
 
 ### Sprint 1 
- Na Sprint 1, foram definidas as features do CAMAAR, assim como os requisitos de cada feature por meio de histórias de usuários, seguindo as técnicas do método BDD. Para a descrição das features, foi utilizado o modelo Cucumber com o auxílio de gems do Ruby, onde cada história foi construída em um arquivo com extensão .feature e se encontra na pasta 'camaar/features/' deste repositório.
+ Na Sprint 1, foram definidas as features do CAMAAR, assim como os requisitos de cada feature por meio de histórias de usuários, seguindo as técnicas do método BDD. Para a descrição das features, foi utilizado o modelo Cucumber com o auxílio de gems do Ruby, onde cada história foi construída em um arquivo com extensão .feature e se encontra na pasta 'camaar/features/' deste repositório. Baseado nas features, foram definidas tambem as regras de negocio e os responsaveis por cada feature com suas respectivas pontuações para o calculo da métrica velocity, e a política de branching utilizada pela equipe. 
 
 #### Features
  Para cada feature a seguir, foi definida uma história de usuário com diferentes cenários, sendo eles felizes ou tristes, para serem usados como base para os testes de aceitação do programa implementado no sistema:
@@ -166,6 +166,32 @@
 ###### 1.4 Regra de Exibição 3: Mensagem de Ausência de Templates
 - **Descrição**: Se não houver nenhum template criado no sistema, o sistema deve exibir uma mensagem informando que não há templates disponíveis e mostrar a opção de criar um novo template.
 - **Justificativa**: Orientar o usuário sobre as próximas ações a serem tomadas na ausência de templates.
+
+##### 7. Edição e deleção de templates
+
+###### 1.1 Regra Geral 1: Permissões de Acesso
+- **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de edição e deleção de templates.
+- **Justificativa**: Garantir que apenas usuários autorizados possam gerenciar os templates.
+
+###### 1.2 Regra de Processamento 1: Alterações nos Itens e Configurações
+- **Descrição**: O Administrador deve ser capaz de fazer alterações nos itens e configurações do template.
+- **Justificativa**: Permitir a personalização do template de acordo com as necessidades específicas.
+
+###### 1.3 Regra de Confirmação 1: Atualização do Template
+- **Descrição**: Após fazer as alterações desejadas, o Administrador deve salvar as alterações.
+- **Justificativa**: Garantir que as mudanças sejam aplicadas e o template seja atualizado com sucesso.
+
+###### 1.4 Regra de Processamento 2: Confirmação de Deleção
+- **Descrição**: O sistema deve solicitar uma confirmação antes de deletar um template.
+- **Justificativa**: Evitar a deleção acidental de templates importantes.
+
+###### 1.6 Regra de Validação 1: Verificação de Alterações
+- **Descrição**: Antes de salvar as alterações, o sistema deve verificar se as alterações feitas são válidas.
+- **Justificativa**: Garantir a integridade e consistência dos templates.
+
+###### 1.7 Regra de Notificação 1: Mensagem de Erro
+- **Descrição**: Se houver problemas com as alterações feitas, o sistema deve exibir uma mensagem de erro.
+- **Justificativa**: Alertar o Administrador sobre problemas de validação e impedir a atualização do template.
 
 
 #### Política de Branching
