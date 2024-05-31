@@ -29,7 +29,6 @@
 12. Visualização de resultados dos formulários
 13. Atualizar base de dados com os dados do SIGAA
 14. Gerar relatório do administrador
-15. Sistema de gerenciamento por departamento
 
 #### Regras de Negócio para cada feature
 
