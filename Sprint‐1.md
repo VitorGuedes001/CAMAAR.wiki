@@ -47,41 +47,41 @@ Qualquer membro da equipe de desenvolvimento pode criar uma nova branch quando n
 - **Descrição**: O arquivo de dados deve estar em formato JSON e seguir o template específico com os campos `code`, `classCode`, `semester`, e uma lista `discente` que inclui os campos `nome`, `curso`, `matricula`, `usuario`, `formacao`, `ocupacao`, `email`.
 - **Justificativa**: Padronizar a entrada de dados para facilitar a importação e validação.
 
-###### 1.4 Regra de Validação 2: Campos Obrigatórios
+###### 1.3 Regra de Validação 2: Campos Obrigatórios
 - **Descrição**: Todos os campos obrigatórios devem estar preenchidos.  
 - **Justificativa**: Garantir que não haja dados ausentes que possam impedir o cadastro correto dos usuários.
 
-###### 1.5 Regra de Verificação 1: Usuário Existente
+###### 1.4 Regra de Verificação 1: Usuário Existente
 - **Descrição**: O sistema deve verificar se já existe um usuário cadastrado com o mesmo `Email` ou `Matrícula` antes de realizar a importação.  
 - **Justificativa**: Evitar a criação de usuários duplicados no sistema.
 
-###### 1.6 Regra de Validação 4: Verificação de Dados Inválidos
+###### 1.5 Regra de Validação 4: Verificação de Dados Inválidos
 - **Descrição**: Se forem encontrados dados inválidos no arquivo, a importação deve ser cancelada.  
 - **Justificativa**: Evitar a entrada de dados corrompidos ou incompletos no sistema.
 
-###### 1.7 Regra de Verificação Inicial 1: Conectividade e Integridade do Sistema
+###### 1.6 Regra de Verificação Inicial 1: Conectividade e Integridade do Sistema
 - **Descrição**: Verificar a conectividade com o banco de dados e a integridade do sistema antes de iniciar a importação.  
 - **Justificativa**: Prevenir falhas técnicas durante o processo de importação.
 
 ##### 2. Sistema de definição de senha
 
-###### 1.1 Regra Geral 1: Link de Definição de Senha
+###### 2.1 Regra Geral 1: Link de Definição de Senha
 - **Descrição**: O link para definir a senha deve ser enviado para o e-mail do usuário após a solicitação de cadastro.
 - **Justificativa**: Garantir que apenas usuários autorizados possam definir suas senhas.
 
-###### 1.2 Regra de Validação 1: Entrada de Senha Válida
+###### 2.2 Regra de Validação 1: Entrada de Senha Válida
 - **Descrição**: A senha deve atender aos critérios de segurança estabelecidos (mínimo de 8 caracteres, contendo caracteres numéricos).
 - **Justificativa**: Garantir a segurança da senha do usuário.
 
-###### 1.3 Regra de Validação 2: Confirmação de Senha
+###### 2.3 Regra de Validação 2: Confirmação de Senha
 - **Descrição**: A confirmação de senha deve coincidir exatamente com a senha inserida.
 - **Justificativa**: Evitar erros de digitação e garantir que o usuário saiba a senha que definiu.
 
-###### 1.4 Regra de Processamento 1: Definição de Senha
+###### 2.4 Regra de Processamento 1: Definição de Senha
 - **Descrição**: Após a validação, a nova senha deve ser armazenada de forma segura (hashing) no banco de dados.
 - **Justificativa**: Garantir a segurança das informações armazenadas.
 
-###### 1.5 Regra de Confirmação 1: Mensagem de Sucesso
+###### 2.5 Regra de Confirmação 1: Mensagem de Sucesso
 - **Descrição**: Exibir uma mensagem de confirmação ao usuário após a definição bem-sucedida da senha.
 - **Justificativa**: Informar ao usuário que o processo foi concluído com sucesso.
 
@@ -116,172 +116,172 @@ Qualquer membro da equipe de desenvolvimento pode criar uma nova branch quando n
 
 ##### 4. Importação de dados do SIGAA
 
-###### 1.1 Regra Geral 1: Permissões de Acesso
+###### 4.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de importação de dados.
 - **Justificativa**: Garantir a segurança e integridade dos dados ao limitar a funcionalidade a usuários autorizados.
 
-###### 1.2 Regra Geral 2: Formato do Arquivo
+###### 4.2 Regra Geral 2: Formato do Arquivo
 - **Descrição**: O arquivo de dados deve estar em formato JSON e seguir o template específico com os campos `code`, `classCode`, `semester`, e uma lista `discente` que inclui os campos `nome`, `curso`, `matricula`, `usuario`, `formacao`, `ocupacao`, `email` para dados dos alunos, e no formato 'code','name','class','class','code','semester','time' para dados de turmas.
 - **Justificativa**: Padronizar a entrada de dados para facilitar a importação e validação.
 
-###### 1.3 Regra de Processamento 1: Atualização da Base de Dados
+###### 4.3 Regra de Processamento 1: Atualização da Base de Dados
 - **Descrição**: Importar os dados do arquivo JSON popular a base de dados do sistema CAMAAR.
 - **Justificativa**: Manter a base de dados populada com as informações mais recentes do SIGAA.
 
-###### 1.4 Regra de Confirmação 1: Mensagem de Sucesso
+###### 4.4 Regra de Confirmação 1: Mensagem de Sucesso
 - **Descrição**: Exibir uma mensagem de confirmação ao Administrador após a conclusão bem-sucedida da importação.
 - **Justificativa**: Informar ao Administrador que a importação foi concluída com sucesso.
 
-###### 1.5 Regra de Notificação 1: Mensagem de Erro de Formato
+###### 4.5 Regra de Notificação 1: Mensagem de Erro de Formato
 - **Descrição**: Exibir uma mensagem de erro se o formato do arquivo JSON for inválido.
 - **Justificativa**: Informar ao Administrador sobre o problema para que possa corrigir o arquivo.
 
-###### 1.6 Regra de Ação 1: Cancelamento da Importação
+###### 4.6 Regra de Ação 1: Cancelamento da Importação
 - **Descrição**: A importação não deve ser realizada se o formato do arquivo JSON for inválido.
 - **Justificativa**: Garantir a integridade da base de dados do sistema.
 
-###### 1.7 Regra de Validação 1: Tipo de Arquivo
+###### 4.7 Regra de Validação 1: Tipo de Arquivo
 - **Descrição**: Verificar se o arquivo selecionado é um arquivo JSON válido.
 - **Justificativa**: Garantir que somente arquivos no formato correto sejam importados.
 
-###### 1.8 Regra de Notificação 2: Mensagem de Erro de Tipo de Arquivo
+###### 4.8 Regra de Notificação 2: Mensagem de Erro de Tipo de Arquivo
 - **Descrição**: Exibir uma mensagem de erro se o arquivo selecionado não for um arquivo JSON válido (por exemplo, arquivo de texto ou CSV).
 - **Justificativa**: Informar ao Administrador sobre a seleção incorreta de arquivo para que possa selecionar o arquivo correto.
 
-###### 1.9 Regra de Ação 2: Cancelamento da Importação
+###### 4.9 Regra de Ação 2: Cancelamento da Importação
 - **Descrição**: A importação não deve ser realizada se o arquivo selecionado não for um arquivo JSON válido.
 - **Justificativa**: Garantir a integridade da base de dados do sistema.
 
 ##### 5. Criar template de formulário
 
-###### 1.1 Regra Geral 1: Permissões de Acesso
+###### 5.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de criação de templates de formulários.
 - **Justificativa**: Garantir que apenas usuários autorizados possam criar e gerenciar templates de formulários.
 
-###### 1.2 Regra Geral 2: Modelo de Formulário
+###### 5.2 Regra Geral 2: Modelo de Formulário
 - **Descrição**: O sistema deve oferecer opções de modelos de formulários para seleção durante a criação do template.
 - **Justificativa**: Facilitar o processo de criação fornecendo modelos pré-definidos.
 
-###### 1.3 Regra de Validação 1: Configuração de Perguntas
+###### 5.3 Regra de Validação 1: Configuração de Perguntas
 - **Descrição**: O Administrador deve configurar as perguntas e opções desejadas no template de formulário.
 - **Justificativa**: Personalizar o formulário de acordo com as necessidades específicas de avaliação.
 
-###### 1.4 Regra de Processamento 1: Salvamento do Template
+###### 5.4 Regra de Processamento 1: Salvamento do Template
 - **Descrição**: Após a configuração das perguntas e opções, o Administrador deve salvar o template.
 - **Justificativa**: Preservar as configurações feitas e permitir o uso futuro do template.
 
-###### 1.5 Regra de Confirmação 1: Mensagem de Sucesso
+###### 5.5 Regra de Confirmação 1: Mensagem de Sucesso
 - **Descrição**: Exibir uma mensagem de confirmação ao Administrador após a criação bem-sucedida do template.
 - **Justificativa**: Informar ao Administrador que o template foi criado com sucesso.
 
-###### 1.6 Regra de Validação 2: Adição de Itens
+###### 5.6 Regra de Validação 2: Adição de Itens
 - **Descrição**: É obrigatório adicionar pelo menos um item (pergunta) ao template antes de salvá-lo.
 - **Justificativa**: Garantir que o template tenha conteúdo significativo para avaliação.
 
-###### 1.7 Regra de Notificação 1: Mensagem de Erro
+###### 5.7 Regra de Notificação 1: Mensagem de Erro
 - **Descrição**: Exibir uma mensagem de erro se o Administrador tentar salvar o template sem adicionar nenhum item.
 - **Justificativa**: Alertar o Administrador sobre a necessidade de adicionar itens ao template.
 
 ##### 6. Visualização dos templates criados
 
-###### 1.1 Regra Geral 1: Permissões de Acesso
+###### 6.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de visualização de templates.
 - **Justificativa**: Garantir que apenas usuários autorizados possam visualizar os templates criados.
 
-###### 1.2 Regra de Exibição 1: Listagem de Templates
+###### 6.2 Regra de Exibição 1: Listagem de Templates
 - **Descrição**: O sistema deve exibir uma lista de todos os templates criados, mostrando o nome, a descrição e as opções de editar ou deletar.
 - **Justificativa**: Facilitar a identificação e o acesso aos templates disponíveis para uso ou edição.
 
-###### 1.3 Regra de Exibição 2: Detalhes do Template
+###### 6.3 Regra de Exibição 2: Detalhes do Template
 - **Descrição**: Ao selecionar um template específico da lista, o sistema deve exibir os detalhes completos do template, incluindo todos os itens e configurações.
 - **Justificativa**: Permitir uma visualização detalhada para facilitar a edição ou revisão do template.
 
-###### 1.4 Regra de Exibição 3: Mensagem de Ausência de Templates
+###### 6.4 Regra de Exibição 3: Mensagem de Ausência de Templates
 - **Descrição**: Se não houver nenhum template criado no sistema, o sistema deve exibir uma mensagem informando que não há templates disponíveis e mostrar a opção de criar um novo template.
 - **Justificativa**: Orientar o usuário sobre as próximas ações a serem tomadas na ausência de templates.
 
 ##### 7. Edição e deleção de templates
 
-###### 1.1 Regra Geral 1: Permissões de Acesso
+###### 7.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de edição e deleção de templates.
 - **Justificativa**: Garantir que apenas usuários autorizados possam gerenciar os templates.
 
-###### 1.2 Regra de Processamento 1: Alterações nos Itens e Configurações
+###### 7.2 Regra de Processamento 1: Alterações nos Itens e Configurações
 - **Descrição**: O Administrador deve ser capaz de fazer alterações nos itens e configurações do template.
 - **Justificativa**: Permitir a personalização do template de acordo com as necessidades específicas.
 
-###### 1.3 Regra de Confirmação 1: Atualização do Template
+###### 7.3 Regra de Confirmação 1: Atualização do Template
 - **Descrição**: Após fazer as alterações desejadas, o Administrador deve salvar as alterações.
 - **Justificativa**: Garantir que as mudanças sejam aplicadas e o template seja atualizado com sucesso.
 
-###### 1.4 Regra de Processamento 2: Confirmação de Deleção
+###### 7.4 Regra de Processamento 2: Confirmação de Deleção
 - **Descrição**: O sistema deve solicitar uma confirmação antes de deletar um template.
 - **Justificativa**: Evitar a deleção acidental de templates importantes.
 
-###### 1.6 Regra de Validação 1: Verificação de Alterações
+###### 7.6 Regra de Validação 1: Verificação de Alterações
 - **Descrição**: Antes de salvar as alterações, o sistema deve verificar se as alterações feitas são válidas.
 - **Justificativa**: Garantir a integridade e consistência dos templates.
 
-###### 1.7 Regra de Notificação 1: Mensagem de Erro
+###### 7.7 Regra de Notificação 1: Mensagem de Erro
 - **Descrição**: Se houver problemas com as alterações feitas, o sistema deve exibir uma mensagem de erro.
 - **Justificativa**: Alertar o Administrador sobre problemas de validação e impedir a atualização do template.
 
 ##### 8. Criar formulário de avaliação
 
-###### 1.1 Regra Geral 1: Permissões de Acesso
+###### 8.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de criação de formulários de avaliação.
 - **Justificativa**: Garantir que apenas usuários autorizados possam criar formulários de avaliação.
 
-###### 1.2 Regra de Processamento 1: Seleção de Template
+###### 8.2 Regra de Processamento 1: Seleção de Template
 - **Descrição**: O Administrador deve selecionar um template existente para criar um novo formulário de avaliação.
 - **Justificativa**: Garantir que o formulário de avaliação seja baseado em um modelo padronizado.
 
-###### 1.3 Regra de Processamento 2: Especificação de Turmas e Semestre
+###### 8.3 Regra de Processamento 2: Especificação de Turmas e Semestre
 - **Descrição**: O Administrador deve especificar as turmas e o semestre atual para o novo formulário.
 - **Justificativa**: Associar o formulário de avaliação a turmas e semestres específicos para facilitar a análise de desempenho.
 
-###### 1.4 Regra de Confirmação 1: Criação do Formulário
+###### 8.4 Regra de Confirmação 1: Criação do Formulário
 - **Descrição**: Após selecionar o template e especificar as turmas e o semestre, o Administrador deve salvar o novo formulário.
 - **Justificativa**: Garantir que o formulário de avaliação seja criado e armazenado no sistema.
 
-###### 1.5 Regra de Validação 1: Verificação de Template
+###### 8.5 Regra de Validação 1: Verificação de Template
 - **Descrição**: O sistema deve verificar se um template foi selecionado antes de permitir a criação do formulário.
 - **Justificativa**: Evitar a criação de formulários sem um modelo definido.
 
-###### 1.6 Regra de Notificação 2: Mensagem de Erro por Campos Não Preenchidos
+###### 8.6 Regra de Notificação 2: Mensagem de Erro por Campos Não Preenchidos
 - **Descrição**: Se o Administrador tentar salvar o formulário sem preencher todos os campos obrigatórios, o sistema deve exibir uma mensagem de erro.
 - **Justificativa**: Informar ao Administrador que todos os campos obrigatórios devem ser preenchidos para a criação do formulário.
 
 ##### 9. Criação de formulário para docentes ou discentes
-###### 1.1 Regra Geral 1: Permissões de Acesso
+###### 9.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de criação de formulários para docentes ou discentes.
 - **Justificativa**: Garantir que apenas usuários autorizados possam criar formulários de avaliação.
 
-###### 1.2 Regra Geral 2: Seleção de Tipo de Destinatário
+###### 9.2 Regra Geral 2: Seleção de Tipo de Destinatário
 - **Descrição**: O Administrador deve selecionar se o formulário é destinado a docentes, discentes ou ambos antes de criar o formulário.
 - **Justificativa**: Garantir a clareza e a precisão no direcionamento das avaliações.
 
-###### 1.3 Regra Geral 3: Seleção de Template
+###### 9.3 Regra Geral 3: Seleção de Template
 - **Descrição**: O Administrador deve selecionar um template existente para criar um novo formulário de avaliação.
 - **Justificativa**: Padronizar os formulários de avaliação para garantir a consistência dos dados coletados.
 
-###### 1.4 Regra Geral 4: Especificação de Turma
+###### 9.4 Regra Geral 4: Especificação de Turma
 - **Descrição**: O Administrador deve especificar a turma a ser avaliada para o novo formulário.
 - **Justificativa**: Associar o formulário de avaliação a turmas para facilitar a análise de desempenho.
 
-###### 1.5 Regra de Validação 1: Verificação de Tipo de Destinatário
+###### 9.5 Regra de Validação 1: Verificação de Tipo de Destinatário
 - **Descrição**: O sistema deve verificar se o tipo de destinatário (docentes, discentes ou ambos) foi selecionado antes de permitir a criação do formulário.
 - **Justificativa**: Evitar a criação de formulários sem um destinatário definido.
 
-###### 1.6 Regra de Notificação 1: Mensagem de Erro por Falta de Tipo de Destinatário
+###### 9.6 Regra de Notificação 1: Mensagem de Erro por Falta de Tipo de Destinatário
 - **Descrição**: Se o Administrador tentar salvar o formulário sem escolher o tipo de destinatário, o sistema deve exibir uma mensagem de erro.
 - **Justificativa**: Informar ao Administrador que a seleção de um tipo de destinatário é obrigatória para a criação do formulário.
 
-###### 1.7 Regra de Validação 2: Verificação de Campos Obrigatórios
+###### 9.7 Regra de Validação 2: Verificação de Campos Obrigatórios
 - **Descrição**: O sistema deve verificar se todos os campos obrigatórios (template, turma e matéria) foram preenchidos antes de permitir a criação do formulário.
 - **Justificativa**: Garantir que todas as informações necessárias estejam presentes para a criação do formulário.
 
-###### 1.8 Regra de Notificação 2: Mensagem de Erro por Campos Não Preenchidos
+###### 9.8 Regra de Notificação 2: Mensagem de Erro por Campos Não Preenchidos
 - **Descrição**: Se o Administrador tentar salvar o formulário sem preencher todos os campos obrigatórios, o sistema deve exibir uma mensagem de erro.
 - **Justificativa**: Informar ao Administrador que todos os campos obrigatórios devem ser preenchidos para a criação do formulário.
 
@@ -336,39 +336,39 @@ Qualquer membro da equipe de desenvolvimento pode criar uma nova branch quando n
 
 
 ##### 13. Atualizar a Base de Dados
-###### 1.1 Regra Geral 1: Permissões de Acesso
+###### 13.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de importação e atualização de dados.
 - **Justificativa**: Garantir a segurança e a integridade dos dados ao limitar a funcionalidade a usuários autorizados.
 
-###### 1.2 Regra Geral 2: Acesso à Página de Importação
+###### 13.2 Regra Geral 2: Acesso à Página de Importação
 - **Descrição**: A página de importação de dados deve estar acessível somente para administradores autenticados.
 - **Justificativa**: Restringir o acesso a funcionalidades sensíveis para evitar alterações não autorizadas.
 
-###### 1.3 Regra Geral 3: Seleção do Arquivo de Dados
+###### 13.3 Regra Geral 3: Seleção do Arquivo de Dados
 - **Descrição**: O sistema deve permitir a seleção de um arquivo contendo os dados atuais do SIGAA para atualização.
 - **Justificativa**: Facilitar o processo de atualização de dados com base nos arquivos fornecidos.
 
-###### 1.4 Regra Geral 4: Validação do Formato do Arquivo
+###### 13.4 Regra Geral 4: Validação do Formato do Arquivo
 - **Descrição**: O sistema deve validar o formato do arquivo selecionado antes de prosseguir com a atualização.
 - **Justificativa**: Garantir que apenas arquivos válidos e no formato esperado sejam processados.
 
-###### 1.5 Regra Geral 5: Confirmação de Atualização
+###### 13.5 Regra Geral 5: Confirmação de Atualização
 - **Descrição**: O administrador deve confirmar a intenção de atualizar a base de dados após selecionar o arquivo.
 - **Justificativa**: Evitar atualizações acidentais ou não intencionais da base de dados.
 
-###### 1.6 Regra Geral 6: Mensagem de Confirmação de Sucesso
+###### 13.6 Regra Geral 6: Mensagem de Confirmação de Sucesso
 - **Descrição**: O sistema deve exibir uma mensagem de confirmação caso a atualização seja realizada com sucesso.
 - **Justificativa**: Informar o administrador sobre o sucesso da operação.
 
-###### 1.7 Regra Geral 7: Mensagem de Erro para Arquivo Inválido
+###### 13.7 Regra Geral 7: Mensagem de Erro para Arquivo Inválido
 - **Descrição**: O sistema deve exibir uma mensagem de erro caso o formato do arquivo seja inválido.
 - **Justificativa**: Informar o administrador sobre a falha na validação do arquivo, orientando sobre a necessidade de um arquivo válido.
 
-###### 1.8 Regra Geral 8: Mensagem de Erro para Arquivo Corrompido
+###### 13.8 Regra Geral 8: Mensagem de Erro para Arquivo Corrompido
 - **Descrição**: O sistema deve exibir uma mensagem de erro caso o arquivo esteja corrompido ou não possa ser lido corretamente.
 - **Justificativa**: Garantir que dados corrompidos não sejam importados, preservando a integridade da base de dados.
 
-###### 1.9 Regra Geral 9: Mensagem de Erro para Problemas na Base de Dados
+###### 13.9 Regra Geral 9: Mensagem de Erro para Problemas na Base de Dados
 - **Descrição**: O sistema deve exibir uma mensagem de erro caso haja problemas na base de dados que impeçam a atualização.
 - **Justificativa**: Informar o administrador sobre problemas técnicos que precisam ser resolvidos antes da atualização.
 
