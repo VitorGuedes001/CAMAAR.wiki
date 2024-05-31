@@ -227,7 +227,7 @@
 - **Descrição**: O Administrador deve selecionar se o formulário é destinado a docentes, discentes ou ambos antes de criar o formulário.
 - **Justificativa**: Garantir a clareza e a precisão no direcionamento das avaliações.
 
-####### 1.3 Regra Geral 3: Seleção de Template
+###### 1.3 Regra Geral 3: Seleção de Template
 - **Descrição**: O Administrador deve selecionar um template existente para criar um novo formulário de avaliação.
 - **Justificativa**: Padronizar os formulários de avaliação para garantir a consistência dos dados coletados.
 
@@ -250,6 +250,43 @@
 ###### 1.8 Regra de Notificação 2: Mensagem de Erro por Campos Não Preenchidos
 - **Descrição**: Se o Administrador tentar salvar o formulário sem preencher todos os campos obrigatórios, o sistema deve exibir uma mensagem de erro.
 - **Justificativa**: Informar ao Administrador que todos os campos obrigatórios devem ser preenchidos para a criação do formulário.
+
+##### 13. Atualizar a Base de Dados
+###### 1.1 Regra Geral 1: Permissões de Acesso
+- **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de importação e atualização de dados.
+- **Justificativa**: Garantir a segurança e a integridade dos dados ao limitar a funcionalidade a usuários autorizados.
+
+###### 1.2 Regra Geral 2: Acesso à Página de Importação
+- **Descrição**: A página de importação de dados deve estar acessível somente para administradores autenticados.
+- **Justificativa**: Restringir o acesso a funcionalidades sensíveis para evitar alterações não autorizadas.
+
+###### 1.3 Regra Geral 3: Seleção do Arquivo de Dados
+- **Descrição**: O sistema deve permitir a seleção de um arquivo contendo os dados atuais do SIGAA para atualização.
+- **Justificativa**: Facilitar o processo de atualização de dados com base nos arquivos fornecidos.
+
+###### 1.4 Regra Geral 4: Validação do Formato do Arquivo
+- **Descrição**: O sistema deve validar o formato do arquivo selecionado antes de prosseguir com a atualização.
+- **Justificativa**: Garantir que apenas arquivos válidos e no formato esperado sejam processados.
+
+###### 1.5 Regra Geral 5: Confirmação de Atualização
+- **Descrição**: O administrador deve confirmar a intenção de atualizar a base de dados após selecionar o arquivo.
+- **Justificativa**: Evitar atualizações acidentais ou não intencionais da base de dados.
+
+###### 1.6 Regra Geral 6: Mensagem de Confirmação de Sucesso
+- **Descrição**: O sistema deve exibir uma mensagem de confirmação caso a atualização seja realizada com sucesso.
+- **Justificativa**: Informar o administrador sobre o sucesso da operação.
+
+###### 1.7 Regra Geral 7: Mensagem de Erro para Arquivo Inválido
+- **Descrição**: O sistema deve exibir uma mensagem de erro caso o formato do arquivo seja inválido.
+- **Justificativa**: Informar o administrador sobre a falha na validação do arquivo, orientando sobre a necessidade de um arquivo válido.
+
+###### 1.8 Regra Geral 8: Mensagem de Erro para Arquivo Corrompido
+- **Descrição**: O sistema deve exibir uma mensagem de erro caso o arquivo esteja corrompido ou não possa ser lido corretamente.
+- **Justificativa**: Garantir que dados corrompidos não sejam importados, preservando a integridade da base de dados.
+
+###### 1.9 Regra Geral 9: Mensagem de Erro para Problemas na Base de Dados
+- **Descrição**: O sistema deve exibir uma mensagem de erro caso haja problemas na base de dados que impeçam a atualização.
+- **Justificativa**: Informar o administrador sobre problemas técnicos que precisam ser resolvidos antes da atualização.
 
 
 #### Política de Branching
