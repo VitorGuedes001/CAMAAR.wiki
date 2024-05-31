@@ -19,6 +19,22 @@
 13. Atualizar base de dados com os dados do SIGAA
 14. Gerar relatório do administrador
 
+#### Responsáveis por cada feature:
+- Vitor Guedes: 4,6,9
+- Johnatan Sousa: 8,11,13
+- Lucas Cardoso: 3,5,12,14
+- Marcelo Vitor: 1,2,7,10
+
+#### Política de Branching
+##### Tipos de Branch:
+1. Main: Branch que contem o sistema em produção com a versão estável mais atual.
+2. sprint-n (Develop Branch):Usado para a integração de novas funcionalidades que estão/foram desenvolvidas na sprint-n, onde "n" identifica a sprint em questão em ordem crescente. 
+ 2.1 Feature Branches: Branch de nome arbitrário escolhido pelo desenvolvedor para criação de funcionalidades individuais. 
+3. Hotfix Branches: Criadas a partir do main branch para correções urgentes em produção. Após a correção, são mesclados de volta ao main.
+
+##### Criação de Branch:
+Qualquer membro da equipe de desenvolvimento pode criar uma nova branch quando necessário, contanto que siga a convenção dos tipos de branches especificadas nesta política e comunique os demais membros da equipe sobre a criação.
+
 #### Regras de Negócio para cada feature
 
 ##### 1. Cadastrar usuários do sistema
@@ -381,14 +397,3 @@
 - **Descrição**: Caso o administrador tente gerar o relatório em CSV sem selecionar um formulário, um aviso deve ser exibido.
 - **Justificativa**: Orientar o administrador sobre a necessidade de selecionar um formulário antes de prosseguir.
 
-
-
-#### Política de Branching
-##### Tipos de Branch:
-1. Main: Branch que contem o sistema em produção com a versão estável mais atual.
-2. sprint-n (Develop Branch):Usado para a integração de novas funcionalidades que estão/foram desenvolvidas na sprint-n, onde "n" identifica a sprint em questão em ordem crescente. 
- 2.1 Feature Branches: Branch de nome arbitrário escolhido pelo desenvolvedor para criação de funcionalidades individuais. 
-3. Hotfix Branches: Criadas a partir do main branch para correções urgentes em produção. Após a correção, são mesclados de volta ao main.
-
-##### Criação de Branch:
-Qualquer membro da equipe de desenvolvimento pode criar uma nova branch quando necessário, contanto que siga a convenção dos tipos de branches especificadas nesta política e comunique os demais membros da equipe sobre a criação.
