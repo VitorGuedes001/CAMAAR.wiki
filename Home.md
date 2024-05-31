@@ -251,6 +251,25 @@
 - **Descrição**: Se o Administrador tentar salvar o formulário sem preencher todos os campos obrigatórios, o sistema deve exibir uma mensagem de erro.
 - **Justificativa**: Informar ao Administrador que todos os campos obrigatórios devem ser preenchidos para a criação do formulário.
 
+##### 11. Responder formulário
+###### 11.1 Regra Geral 1: Acesso ao Formulário
+- **Descrição**: Apenas usuários logados e matriculados em turmas podem acessar e responder os formulários de avaliação.
+- **Justificativa**: Garantir que apenas alunos inscritos possam avaliar as turmas relevantes.
+
+###### 11.2 Regra Geral 2: Visualização de Formulários
+- **Descrição**: O usuário deve visualizar apenas os formulários das turmas em que está matriculado.
+- **Justificativa**: Assegurar que os alunos avaliem apenas as turmas pertinentes ao seu registro acadêmico.
+
+###### 11.3 Regra Geral 3: Preencher todos os campos obrigatórios
+- **Descrição**: O sistema deve exigir que todas as perguntas obrigatórias do questionário sejam respondidas antes de permitir a submissão.
+- **Justificativa**: Garantir que o formulário tenha o mínimo de perguntas respondidas para ser submetido, proporcionando feedback completo.
+
+###### 11.4 Regra Geral 5: Mensagem de Confirmação
+- **Descrição**: Após a submissão bem-sucedida do questionário, o sistema deve exibir uma mensagem de confirmação.
+- **Justificativa**: Informar o usuário de que suas respostas foram registradas com sucesso.
+
+
+
 ##### 13. Atualizar a Base de Dados
 ###### 1.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: Apenas usuários com perfil de Administrador podem acessar a funcionalidade de importação e atualização de dados.
