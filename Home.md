@@ -40,7 +40,7 @@
 - **Justificativa**: Garantir a segurança e integridade dos dados ao limitar a funcionalidade a usuários autorizados.
 
 ###### 1.2 Regra Geral 2: Formato do Arquivo
-- **Descrição**: O arquivo de dados deve estar em formato JSON e seguir o template específico com os campos `code`, `classCode`, `semester`, e uma lista `dicente` que inclui os campos `nome`, `curso`, `matricula`, `usuario`, `formacao`, `ocupacao`, `email`.
+- **Descrição**: O arquivo de dados deve estar em formato JSON e seguir o template específico com os campos `code`, `classCode`, `semester`, e uma lista `discente` que inclui os campos `nome`, `curso`, `matricula`, `usuario`, `formacao`, `ocupacao`, `email`.
 - **Justificativa**: Padronizar a entrada de dados para facilitar a importação e validação.
 
 ###### 1.4 Regra de Validação 2: Campos Obrigatórios
@@ -61,9 +61,26 @@
 
 ##### 2. Sistema de definição de senha
 
-###### 1.8 Regra de Notificação 2: Mensagem de Erro Técnico
-- **Descrição**: Exibir uma mensagem de erro ao Administrador indicando a natureza do problema técnico.  
-- **Justificativa**: Informar ao Administrador sobre o problema técnico para que possam ser tomadas as medidas adequadas.
+###### 1.1 Regra Geral 1: Link de Definição de Senha
+- **Descrição**: O link para definir a senha deve ser enviado para o e-mail do usuário após a solicitação de cadastro.
+- **Justificativa**: Garantir que apenas usuários autorizados possam definir suas senhas.
+
+###### 1.2 Regra de Validação 1: Entrada de Senha Válida
+- **Descrição**: A senha deve atender aos critérios de segurança estabelecidos (mínimo de 8 caracteres, contendo caracteres numéricos).
+- **Justificativa**: Garantir a segurança da senha do usuário.
+
+###### 1.3 Regra de Validação 2: Confirmação de Senha
+- **Descrição**: A confirmação de senha deve coincidir exatamente com a senha inserida.
+- **Justificativa**: Evitar erros de digitação e garantir que o usuário saiba a senha que definiu.
+
+###### 1.4 Regra de Processamento 1: Definição de Senha
+- **Descrição**: Após a validação, a nova senha deve ser armazenada de forma segura (hashing) no banco de dados.
+- **Justificativa**: Garantir a segurança das informações armazenadas.
+
+###### 1.5 Regra de Confirmação 1: Mensagem de Sucesso
+- **Descrição**: Exibir uma mensagem de confirmação ao usuário após a definição bem-sucedida da senha.
+- **Justificativa**: Informar ao usuário que o processo foi concluído com sucesso.
+
 
 #### Política de Branching
 ##### Tipos de Branch:
