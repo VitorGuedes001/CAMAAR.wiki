@@ -318,10 +318,7 @@ Qualquer membro da equipe de desenvolvimento pode criar uma nova branch quando n
 - **Descrição**: Após a submissão bem-sucedida do questionário, o sistema deve exibir uma mensagem de confirmação.
 - **Justificativa**: Informar o usuário de que suas respostas foram registradas com sucesso.
 
-# Visualização de Resultados dos Formulários
-
-##### 12. Regras de Negócio
-
+# 12. Visualização de Resultados dos Formulários
 ###### 12.1 Regra Geral 1: Permissões de Acesso
 - **Descrição**: A visualização de resultados dos formulários está disponível apenas para administradores autenticados.
 - **Justificativa**: Garantir que apenas usuários autorizados possam acessar os resultados dos formulários.
