@@ -25,6 +25,22 @@
 - Lucas Cardoso: 3,5,12,14
 - Marcelo Vitor: 1,2,7,10
 
+#### Métricas de velocidade por feature (Pontos):
+1. Cadastrar usuários do sistema: '1 pontos'
+2. Sistema de definição de senha: '3 pontos'
+3. Sistema de Login: '2 pontos'
+4. Importar dados do SIGAA: '2 pontos'
+5. Criar template de formulário: '1 pontos'
+6. Visualização dos templates criados: '3 pontos' 
+7. Edição e deleção de templates: '5 pontos'
+8. Criar formulário de avaliação: '3 pontos'
+9. Criação de formulário para docentes ou discentes: '5 pontos'
+10. Visualização de formulários para responder: '1 pontos'
+11. Responder formulário: '2 pontos'
+12. Visualização de resultados dos formulários: '2 pontos'
+13. Atualizar base de dados com os dados do SIGAA: '5 pontos'
+14. Gerar relatório do administrador: '5 pontos'
+
 #### Política de Branching
 ##### Tipos de Branch:
 1. Main: Branch que contem o sistema em produção com a versão estável mais atual.
