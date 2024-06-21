@@ -1,6 +1,4 @@
-# Sprint-2 (3 semanas)
-
-## Resumo da Sprint 2
+## Resumo da Sprint 2(3 semanas)
 
 Na Sprint 2, foram implementadas as features 1, 2 e 3. Nessas features, o desenvolvimento, a parte do front-end, do back-end e os testes estão prontos.
 Já as features 4, 5, 6 e 7 foram iniciadas, a primeira, com o front-end e o back-end implementado e a última apenas com o front-end.
