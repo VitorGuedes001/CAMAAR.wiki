@@ -9,26 +9,26 @@ Ademais, o [kanban das issues](https://github.com/users/VitorGuedes22/projects/2
 
 ### Features totalmente implementadas:
 
-- Cadastrar usuários do sistema
-- Sistema de definição de senha
-- Sistema de Login
+1. Cadastrar usuários do sistema
+2. Sistema de definição de senha
+3. Sistema de Login
 
 ### Features parcialmente implementadas:
 
-- Importar dados do SIGAA
-- Criar template de formulário
-- Visualização dos templates criados
-- Edição e deleção de templates
+4. Importar dados do SIGAA
+5. Criar template de formulário
+6. Visualização dos templates criados
+7. Edição e deleção de templates
 
 ### Features que serão implementadas posteriormente:
 
-- Criar formulário de avaliação
-- Criação de formulário para docentes ou discentes
-- Visualização de formulários para responder
-- Responder formulário
-- Visualização de resultados dos formulários
-- Atualizar base de dados com os dados do SIGAA
-- Gerar relatório do administrador
+8. Criar formulário de avaliação
+9. Criação de formulário para docentes ou discentes
+10. Visualização de formulários para responder
+11. Responder formulário
+12. Visualização de resultados dos formulários
+13. Atualizar base de dados com os dados do SIGAA
+14. Gerar relatório do administrador
 
 ## Métricas de Velocidade por Feature (Pontos):
 
