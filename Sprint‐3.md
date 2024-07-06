@@ -1,8 +1,8 @@
 # Complexidade ciclomática < 10 por método
 
 
-| Arquivo                  | Antes       | Depois      |
-
+| Arquivo | Antes | Depois |
+|--------------------------|-------------|-------------|
 | application_controller.rb|-------------|-------------|
 | classes_controller.rb    |-------------|-------------|
 | pages_controller.rb      |-------------|-------------|
