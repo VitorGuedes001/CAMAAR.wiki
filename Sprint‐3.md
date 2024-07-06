@@ -1,15 +1,15 @@
 # Complexidade ciclomática < 10 por método
 
 
-Arquivo | Antes | Depois |
-application_controller.rb|-------------|-------------|
-classes_controller.rb|-------------|-------------|
-pages_controller.rb|-------------|-------------|
-questions_controller.rb|-------------|-------------|
-sessions_controller.rb|-------------|-------------|
-surveys_controller.rb|-------------|-------------|
-teste_controller.rb|-------------|-------------|
-users_controller.rb|-------------|-------------|
+| Arquivo | Antes | Depois |
+| application_controller.rb|-------------|-------------|
+| classes_controller.rb|-------------|-------------|
+| pages_controller.rb|-------------|-------------|
+| questions_controller.rb|-------------|-------------|
+| sessions_controller.rb|-------------|-------------|
+| surveys_controller.rb|-------------|-------------|
+| teste_controller.rb|-------------|-------------|
+| users_controller.rb|-------------|-------------|
 
 #  ABC Score < 20 por método
 
